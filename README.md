@@ -25,6 +25,8 @@ lockfile you trusted last time.**
 - **Read-only.** It never installs anything and never executes a package's scripts.
 - **Stable `--json`** on every command, designed for machine consumption.
 
+<img src="docs/demo.gif" alt="Terminal recording: scriptpeek scan lists the packages in a lockfile that declare lifecycle scripts, and scriptpeek diff rates a newly added script package as high severity" width="100%">
+
 ## Quick look
 
 Transcripts from real runs against the repository's test fixtures
