@@ -62,14 +62,14 @@ exit: 1
 ## Install
 
 ```bash
-npx scriptpeek scan
+npx github:ecoreal/scriptpeek scan   # straight from Git — works today
 ```
 
 That's it — no project files are touched. To have the command available
 everywhere:
 
 ```bash
-npm install -g scriptpeek
+npm install -g github:ecoreal/scriptpeek
 ```
 
 ## Usage

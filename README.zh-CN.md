@@ -59,13 +59,13 @@ exit: 1
 ## 安装
 
 ```bash
-npx scriptpeek scan
+npx github:ecoreal/scriptpeek scan   # straight from Git — works today
 ```
 
 一行即可运行，不改动任何项目文件。想全局可用：
 
 ```bash
-npm install -g scriptpeek
+npm install -g github:ecoreal/scriptpeek
 ```
 
 ## 用法
